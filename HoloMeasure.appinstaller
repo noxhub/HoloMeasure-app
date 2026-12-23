@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<AppInstaller xmlns="http://schemas.microsoft.com/appx/appinstaller/2018" Version="0.7.0.0" Uri="https://noxhub.github.io/HoloMeasure-app/HoloMeasure.appinstaller">
-  <MainPackage Name="HoloMeasure" Publisher="CN=HoloMeasure" Version="0.7.0.0" ProcessorArchitecture="arm64" Uri="https://noxhub.github.io/HoloMeasure-app/HoloMeasure_0.7.0.0_ARM64.msix" />
+<AppInstaller xmlns="http://schemas.microsoft.com/appx/appinstaller/2018" Version="0.8.0.0" Uri="https://noxhub.github.io/HoloMeasure-app/HoloMeasure.appinstaller">
+  <MainPackage Name="HoloMeasure" Publisher="CN=HoloMeasure" Version="0.8.0.0" ProcessorArchitecture="arm64" Uri="https://noxhub.github.io/HoloMeasure-app/HoloMeasure_0.8.0.0_ARM64.msix" />
   <Dependencies>
     <Package Name="Microsoft.NET.Native.Framework.2.2" Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US" Version="2.2.29512.0" ProcessorArchitecture="arm64" Uri="https://noxhub.github.io/HoloMeasure-app/Microsoft.NET.Native.Framework.2.2.appx" />
     <Package Name="Microsoft.NET.Native.Runtime.2.2" Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US" Version="2.2.28604.0" ProcessorArchitecture="arm64" Uri="https://noxhub.github.io/HoloMeasure-app/Microsoft.NET.Native.Runtime.2.2.appx" />
